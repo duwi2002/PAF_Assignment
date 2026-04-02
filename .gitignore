@@ -13,5 +13,5 @@ target/
 .DS_Store
 
 # IDE
-.vscode/
 .idea/
+config.bat
